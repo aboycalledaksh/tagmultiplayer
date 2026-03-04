@@ -1,0 +1,12 @@
+{
+  "name": "pokie-tag-server",
+  "version": "1.0.0",
+  "description": "WebSocket game server for Pokie Tag",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
